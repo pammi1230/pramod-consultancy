@@ -1,0 +1,133 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: rgb(231, 238, 241);
+    color: #1c1e21;
+}
+
+/* Header */
+header {
+    background-color: #1877f2;
+    padding: 20px 50px;
+    color: white;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    min-height: 70vh;
+}
+
+.hero-left h2 {
+    font-size: 48px;
+    color: #2f86f8;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    font-size: 20px;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    padding: 14px 28px;
+    background-color: #42c927;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Animated Box */
+.animated-box {
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(45deg, #1877f2, #42c927, #f2a02f);
+    border-radius: 20px;
+    animation: moveBox 8s infinite alternate ease-in-out;
+}
+
+@keyframes moveBox {
+    0% { transform: translate(0,0) rotate(0deg); }
+    25% { transform: translate(150px, 0) rotate(45deg); }
+    50% { transform: translate(150px, 150px) rotate(90deg); }
+    75% { transform: translate(0, 150px) rotate(135deg); }
+    100% { transform: translate(0, 0) rotate(180deg); }
+}
+
+/* Services Section */
+.services {
+    padding: 50px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #2f86f8;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.service {
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.5s;
+    cursor: pointer;
+}
+
+.service:hover {
+    transform: translateY(-10px);
+}
+
+.box1 { background-color: #e74c3c; }
+.box2 { background-color: #f1c40f; }
+.box3 { background-color: #8e44ad; }
+.box4 { background-color: #27ae60; }
+
+/* Footer */
+footer {
+    background-color: #1c1e21;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
